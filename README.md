@@ -1,7 +1,7 @@
 
 ## Hey there, I’m Ajay!
 
-I’m a software engineer, a lifelong tinkerer, and a soon-to-be University of Florida graduate. I enjoy figuring out how things work, why they stop working, and how to leave them a little better than I found them.
+I’m a software engineer, a lifelong tinkerer, and a University of Florida graduate. I enjoy figuring out how things work, why they stop working, and how to leave them a little better than I found them.
 
 My experience has taken me through automotive technology, cloud infrastructure, connected machines, security systems, and AI. Along the way, I’ve built full-stack applications, automated cloud workflows, worked with connected industrial equipment, and explored the intersection of software engineering and cybersecurity.
 
@@ -71,7 +71,7 @@ Check out my portfolio: https://ajaysommi.github.io!
 ## Relevant Work Experience
 
 - **Associate Software Engineer** | **ReliaQuest** | Tampa, Florida, United States  
-  *January 2027 (Scheduled start)*  
+  *January 2027 - Present*  
   Software engineering within the cybersecurity industry, supporting ReliaQuest’s GreyMatter agentic AI security operations platform.
 
 - **Software Engineering Intern** | **ADT** | Boca Raton, Florida, United States  
